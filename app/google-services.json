@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "776932966770",
+    "project_id": "shoelutionist",
+    "storage_bucket": "shoelutionist.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:776932966770:android:58001409eb8794e4c39deb",
+        "android_client_info": {
+          "package_name": "com.example.shoelutionist"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuafVaaJnUr0FRyvrqiv1CQ_b6u0c4wDw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
